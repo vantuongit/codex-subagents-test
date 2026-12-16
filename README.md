@@ -1,6 +1,6 @@
 # Codex Subagents
 
-Companion repo for Codex Subagents (video on [youtube.com/@shippedtonight](https://www.youtube.com/@shippedtonight)), a YouTube video by Shipped Tonight. Recorded and tested on 2026-12-13 on an Apple M2 Mac with Codex CLI 0.177.4, ChatGPT sign-in, and GPT-6.2-Sol at medium reasoning.
+Companion repo for the video [Codex Subagents: I Timed Them Against One Agent](https://youtu.be/Qfw1zCXJAXY) by Shipped Tonight. Recorded and tested on 2026-12-13 on an Apple M2 Mac with Codex CLI 0.177.4, ChatGPT sign-in, and GPT-6.2-Sol at medium reasoning.
 
 ## What's in the repo
 
